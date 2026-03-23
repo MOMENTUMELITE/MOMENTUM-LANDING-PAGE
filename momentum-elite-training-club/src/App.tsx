@@ -177,6 +177,7 @@ export default function App() {
                     >
                       {[
                         { id: 'es', label: 'Español' },
+                        { id: 'ca', label: 'Català' },
                         { id: 'en', label: 'English' },
                         { id: 'de', label: 'Deutsch' },
                         { id: 'pl', label: 'Polski' },

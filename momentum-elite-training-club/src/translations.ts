@@ -548,7 +548,117 @@ export const translations = {
         errorConnection: "Erro de conexão. Por favor, verifique sua internet."
       }
     }
+  },
+  "ca": {
+    nav: {
+      services: "Serveis",
+      about: "Sobre Mi",
+      testimonials: "Testimonis",
+      cta: "Començar Ara"
+    },
+    hero: {
+      transform: "TRANSFORMA EL TEU COS",
+      limits: "SUPERA ELS TEUS LÍMITS",
+      potencial: "POTENCIAL.",
+      domina: "DOMINA EL TEU",
+      guaranteed: "TRANSFORMACIÓ REAL GARANTIDA",
+      description: "No venem rutines, forgem resultats. Entrenament d'elit dissenyat per a qui no accepta excuses i busca un servei d'entrenament de primer nivell.",
+      trial: "Reserva la teva Classe de Prova",
+      programs: "Veure Programes",
+      clients: "+50 clients transformats"
+    },
+    stats: {
+      transformed: "Clients Transformats",
+      lost: "Quilos Perduts",
+      exp: "Anys d'Exp.",
+      certs: "Certificacions"
+    },
+    services: {
+      subtitle: "Els Nostres Serveis",
+      title: "Alt Rendiment Sense Excuses",
+      description: "Programes d'entrenament avançats per a qui busca resultats reals i duradors. Entrenaments de força, resistència i potenciació esportiva. Pèrdua de greix i condicionament físic.",
+      items: [
+        {
+          title: "Entrenament 1 a 1",
+          description: "Sessions personalitzades dissenyades exclusivament per als teus objectius i nivell de condició física.",
+          price: "Des de 30€/sessió"
+        },
+        {
+          title: "Pla de Nutrició",
+          description: "Guia alimentària basada en la ciència per potenciar els teus resultats i millorar la teva salut.",
+          price: "Inclòs en plans Pro"
+        },
+        {
+          title: "Seguiment Online",
+          description: "Entrena on vulguis amb rutines digitals i suport 24/7 via WhatsApp.",
+          price: "Des de 60€/mes"
+        },
+        {
+          title: "Massatges Terapèutics",
+          description: "Recuperació integral: Massatge Esportiu per a descàrrega muscular, Tailandes per a flexibilitat i Californià per a relaxació profunda.",
+          price: "Consultar preus"
+        }
+      ]
+    },
+    about: {
+      subtitle: "Sobre Mi",
+      title: "Hola, soc en Micky. El teu guia en aquest camí.",
+      p1: "La meva passió pel fitness va néixer de la meva pròpia transformació. Entenc els desafiaments, els dubtes i com n'és de difícil fer el primer pas.",
+      p2: "Com a entrenador certificat, el meu objectiu no és només que et vegis bé al mirall, sinó que et sentis fort, amb energia i capaç de conquerir qualsevol meta.",
+      certs: [
+        "Certificació en Entrenament Personal",
+        "Especialista en Nutrició Esportiva",
+        "Coach de Mobilitat i Flexibilitat",
+        "Més de 10 anys d'entrenament presencial"
+      ]
+    },
+    testimonials: {
+      subtitle: "Testimonis",
+      title: "Històries d'Èxit",
+      items: [
+        {
+          name: "Carlos R.",
+          role: "Empresari",
+          content: "Vaig perdre 12kg en 3 mesos. El millor no va ser el pes, sinó recuperar la meva energia per jugar amb els meus fills."
+        },
+        {
+          name: "Magdalena P.",
+          role: "Dissenyadora",
+          content: "En Micky em va ensenyar que no es tracta de menjar menys, sinó de menjar millor. La meva relació amb el menjar va canviar totalment."
+        },
+        {
+          name: "Javier S.",
+          role: "Estudiant",
+          content: "Buscava guanyar massa muscular i en 6 mesos els resultats són increïbles. El seguiment online és clau."
+        }
+      ]
+    },
+    contact: {
+      subtitle: "Contacte",
+      title: "Llest per al canvi?",
+      ready: "Llest per al ",
+      change: "canvi?",
+      description: "Escriu-me avui mateix i programem una trucada de 15 minuts per conèixer els teus objectius. Sense compromís.",
+      form: {
+        name: "Nom",
+        namePlaceholder: "El teu nom",
+        email: "Email",
+        emailPlaceholder: "tu@email.com",
+        phone: "Telèfon",
+        phonePlaceholder: "El teu número",
+        objective: "Objectiu Principal",
+        objectives: ["Perdre Greix", "Guanyar Múscul", "Millorar Salut", "Rendiment Esportiu"],
+        message: "Missatge (Opcional)",
+        messagePlaceholder: "Explica'm un poc sobre tu...",
+        submit: "Enviar Missatge",
+        submitting: "Enviant...",
+        successTitle: "Missatge Rebut!",
+        successText: "Em posaré en contacte amb tu en menys de 24 hores.",
+        errorFormspree: "Hi ha hagut un problema. Assegura't d'haver confirmat el formulari al teu compte de Formspree.",
+        errorConnection: "Error de connexió. Si us plau, revisa el teu internet."
+      }
+    }
   }
 };
 
-export type Language = 'es' | 'en' | 'de' | 'pl' | 'pt';
+export type Language = 'es' | 'en' | 'de' | 'pl' | 'pt' | 'ca';
